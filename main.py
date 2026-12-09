@@ -50,9 +50,6 @@ avengers_roster = [
     ("Nick Fury", "S.H.I.E.L.D. Director"),
 ]
 
-
-#member check
-
 def candidate_checker(e):
     f_name = document.getElementById("first_name").value.strip()
     l_name = document.getElementById("last_name").value.strip()
@@ -74,11 +71,7 @@ def candidate_checker(e):
             f"Sorry, {candidate}. Your name is not on the Avengers member list."
         )
 
-
-# ---------- Element checker page ----------
-
 def element_checker(e):
-    # Look up the non-metal matching the symbol the user typed.
     element_symbol = document.getElementById("element_name").value.strip().title()
     result_box = document.getElementById("result")
     result = non_metals.get(element_symbol)
@@ -95,11 +88,7 @@ def element_checker(e):
         <b>Atomic Mass:</b> {result[2]}
         '''
 
-
-# ---------- Members page ----------
-
 def show_members():
-    # Build one card for each name in the roster.
     member_list = document.getElementById("member-list")
     cards = []
     for name, hero_name in avengers_roster:
@@ -133,6 +122,4 @@ def result_checker(e):
     document.getElementById("last_name").value = ""
     show_members()
 
-
-# Show the starting roster when the page loads.
 show_members()
