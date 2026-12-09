@@ -1,9 +1,6 @@
 from pyscript import document
 
-
-# ---------- Data ----------
-
-# Civilian names of official Avengers members (lowercase for easy matching).
+#members
 club_members = {
     "tony stark", "steve rogers", "thor odinson", "bruce banner",
     "natasha romanoff", "clint barton", "peter parker", "wanda maximoff",
@@ -11,7 +8,7 @@ club_members = {
     "hope van dyne", "t'challa", "carol danvers", "nick fury",
 }
 
-# Non-metal elements: symbol -> (name, atomic number, atomic mass).
+# metal
 non_metals = {
     "H": ("Hydrogen", 1, "1.008"),
     "He": ("Helium", 2, "4.0026"),
@@ -32,7 +29,8 @@ non_metals = {
     "Rn": ("Radon", 86, "222"),
 }
 
-# Roster shown on the Avengers Members page: (civilian name, hero name).
+#roster check
+
 avengers_roster = [
     ("Tony Stark", "Iron Man"),
     ("Steve Rogers", "Captain America"),
@@ -53,10 +51,9 @@ avengers_roster = [
 ]
 
 
-# ---------- Homepage: membership check ----------
+#member check
 
 def candidate_checker(e):
-    # Read the name fields from the homepage.
     f_name = document.getElementById("first_name").value.strip()
     l_name = document.getElementById("last_name").value.strip()
     result = document.getElementById("result")
